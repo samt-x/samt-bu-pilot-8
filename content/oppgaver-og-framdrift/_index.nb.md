@@ -3,6 +3,9 @@ id: 87401785-b37a-4d14-a7c2-3203204e41c4
 title: "Oppgaver og framdrift"
 linkTitle: "Oppgaver og framdrift"
 weight: 15
+lastmod: 2026-12-02T01:48:56+01:00
+last_editor: Erik Hagen
+
 ---
 
 Oppgavene i pilot 8 ligger som issues i [samt-bu-pilot-8](https://github.com/samt-x/samt-bu-pilot-8/issues) og på brettet [SAMT-BU Pilot 8 – Skolebevis](https://github.com/orgs/samt-x/projects/23) (Project 23). Denne siden viser hvor arbeidet står.
