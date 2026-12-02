@@ -1,4 +1,5 @@
 ---
+id: 87401785-b37a-4d14-a7c2-3203204e41c4
 title: "Oppgaver og framdrift"
 linkTitle: "Oppgaver og framdrift"
 weight: 15
